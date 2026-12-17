@@ -2,7 +2,7 @@
 
 - 🌱 I’m currently learning **Software Engineering**
 
-- 📫 How to reach me **hesamkharazmi.dev@gmail.com**
+- 📫 How to reach me **hesamkharazmiii@gmail.com**
 
 - 📄 Know about my experiences [on my LinkedIn.](https://www.linkedin.com/in/hesam-kharazmipour/)
 
